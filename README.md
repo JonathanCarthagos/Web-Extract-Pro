@@ -1,8 +1,8 @@
-# Extract Pro: Reverse Engineer Web Design in Seconds
+# Web Extract Pro: Reverse Engineer Web Design in Seconds
 
-Unlock the code behind your favorite websites with **Extract Pro**. Transform any web element into reusable components instantly—and completely for free.
+Unlock the code behind your favorite websites with **Web Extract Pro**. Transform any web element into reusable components instantly—and completely for free.
 
-Tired of manual inspection? Extract Pro automates the reverse engineering process, letting you capture the design and structure of any webpage to learn, adapt, and build faster.
+Tired of manual inspection? Web Extract Pro automates the reverse engineering process, letting you capture the design and structure of any webpage to learn, adapt, and build faster.
 
 ---
 
@@ -14,7 +14,7 @@ Tired of manual inspection? Extract Pro automates the reverse engineering proces
 - **Clean Output** — Get minimalistic, production-ready code without the bloat.
 - **100% Free** — Access all powerful features without any subscription barriers.
 
-Whether you're studying high-level web architecture or looking to speed up your frontend workflow, Extract Pro is your ultimate developer toolkit.
+Whether you're studying high-level web architecture or looking to speed up your frontend workflow, Web Extract Pro is your ultimate developer toolkit.
 
 **Turn your inspiration into code today!**
 
@@ -25,7 +25,7 @@ Whether you're studying high-level web architecture or looking to speed up your 
 1. Open `chrome://extensions/` in Chrome (or `edge://extensions/` in Edge)
 2. Enable **Developer mode** (top right corner)
 3. Click **Load unpacked**
-4. Select the `Magic Extractor` folder
+4. Select the `Web Extract Pro` folder
 
 ---
 

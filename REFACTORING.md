@@ -1,4 +1,4 @@
-# WebExtract Pro – Estratégia de Refatoração
+# Web Extract Pro – Estratégia de Refatoração
 
 ## Resumo da Mudança
 

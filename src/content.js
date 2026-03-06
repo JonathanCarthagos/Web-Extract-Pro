@@ -1,5 +1,5 @@
 /**
- * WebExtract Pro – Content Script
+ * Web Extract Pro – Content Script
  * Single in-page UI with Shadow DOM, State Machine, and Draggable widget.
  */
 (function () {
@@ -361,7 +361,7 @@
     return `
       <div class="wep-view wep-view--idle">
         <div class="wep-drag-handle __wep-header">
-          <h2>WebExtract Pro</h2>
+          <h2>Web Extract Pro</h2>
           <button class="__wep-close-btn" data-action="close">✕</button>
         </div>
         <div class="__wep-section">
@@ -424,7 +424,7 @@
     return `
       <div class="wep-view wep-view--result">
         <div class="wep-drag-handle __wep-header">
-          <h2>WebExtract Pro</h2>
+          <h2>Web Extract Pro</h2>
           <button class="__wep-close-btn" data-action="close">✕</button>
         </div>
         <div class="__wep-info-bar">

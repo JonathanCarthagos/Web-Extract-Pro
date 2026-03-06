@@ -1,5 +1,5 @@
 /**
- * WebExtract Pro – Background Service Worker
+ * Web Extract Pro – Background Service Worker
  * Handles icon click and keyboard shortcut to toggle the in-page widget.
  */
 const tabStates = new Map();
@@ -35,7 +35,7 @@ async function toggleWidget(tab) {
     const response = await chrome.tabs.sendMessage(tab.id, { type: "toggle-widget" });
     tabState.widgetOpen = response?.widgetOpen ?? !tabState.widgetOpen;
   } catch (e) {
-    console.warn("WebExtract Pro: Cannot inject on this page.", e);
+    console.warn("Web Extract Pro: Cannot inject on this page.", e);
   }
 }
 

@@ -1,8 +1,8 @@
-# WebExtract Pro – Documentação Completa
+# Web Extract Pro – Documentação Completa
 
 ## Visão Geral
 
-WebExtract Pro é uma extensão de navegador (Chrome/Edge, Manifest V3) que permite **selecionar qualquer elemento** de uma página web e **copiar seu código** em diferentes formatos: HTML, CSS, Tailwind CSS ou React JSX.
+Web Extract Pro é uma extensão de navegador (Chrome/Edge, Manifest V3) que permite **selecionar qualquer elemento** de uma página web e **copiar seu código** em diferentes formatos: HTML, CSS, Tailwind CSS ou React JSX.
 
 **100% client-side** — Nenhum dado é enviado para servidores. Tudo roda no navegador.
 

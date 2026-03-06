@@ -1,4 +1,4 @@
-# Chrome Web Store – Guia de Publicação (WebExtract Pro)
+# Chrome Web Store – Guia de Publicação (Web Extract Pro)
 
 Use este documento para preencher os campos obrigatórios na aba **Privacy practices** e em outras seções do Chrome Web Store.
 
@@ -45,10 +45,10 @@ Remove the `@import` line from `src/panel.css` (line 6) and use a system font fa
 ## 2. Single Purpose Description
 
 **Single purpose (short):**  
-WebExtract Pro lets developers select any element on a webpage and copy its HTML, CSS, Tailwind, or React code to the clipboard for learning and reuse.
+Web Extract Pro lets developers select any element on a webpage and copy its HTML, CSS, Tailwind, or React code to the clipboard for learning and reuse.
 
 **Single purpose (detailed):**  
-WebExtract Pro is a developer tool that helps users extract and copy the HTML structure and computed CSS of any element on a webpage. When the user activates the extension and clicks an element, it generates code in multiple formats (HTML, CSS, Tailwind, React/JSX) and allows one-click copy to the clipboard. All processing is done locally; no data is sent to external servers. The extension has a single purpose: to assist developers in reverse-engineering and reusing web design elements.
+Web Extract Pro is a developer tool that helps users extract and copy the HTML structure and computed CSS of any element on a webpage. When the user activates the extension and clicks an element, it generates code in multiple formats (HTML, CSS, Tailwind, React/JSX) and allows one-click copy to the clipboard. All processing is done locally; no data is sent to external servers. The extension has a single purpose: to assist developers in reverse-engineering and reusing web design elements.
 
 ---
 
@@ -97,4 +97,4 @@ A extensão usa scripting para injetar seus scripts (widget, extrator de CSS, co
 A extensão usa storage para salvar preferências do usuário localmente: formato de componente, formato de estilo, modo de cópia e última aba selecionada. Nenhum dado pessoal é armazenado. Tudo permanece no dispositivo do usuário.
 
 ### Propósito único
-WebExtract Pro permite que desenvolvedores selecionem qualquer elemento em uma página web e copiem seu código HTML, CSS, Tailwind ou React para a área de transferência, para aprendizado e reutilização. Todo o processamento é feito localmente; nenhum dado é enviado a servidores externos.
+Web Extract Pro permite que desenvolvedores selecionem qualquer elemento em uma página web e copiem seu código HTML, CSS, Tailwind ou React para a área de transferência, para aprendizado e reutilização. Todo o processamento é feito localmente; nenhum dado é enviado a servidores externos.
