@@ -1,0 +1,20 @@
+# macOS
+.DS_Store
+
+# Node (se usar no futuro)
+node_modules/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Build/dist
+dist/
+build/
+*.zip
+
+# Logs
+*.log
+npm-debug.log*
